@@ -10,7 +10,7 @@ from google import genai
 from google.genai import types
 
 
-MODEL = "gemini-2.5-flash"
+MODEL = "gemini-3.5-flash-lite"
 SUPPORTED_IMAGE_TYPES = {
     ".jpg": "image/jpeg",
     ".jpeg": "image/jpeg",
